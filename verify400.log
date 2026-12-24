@@ -1,0 +1,4 @@
+witnesses valid for all n<=6000
+brute-force g_3 matches table for n<=300
+negative control: excess g+1 witness would need sum 528 != 527
+ALL CHECKS PASSED

@@ -1,0 +1,5 @@
+Clean-copy test 2026-12-24: fresh dir with g400.c, verify400.py, g3_table.txt
+gcc -O2 -o g400 g400.c && ./g400 500 g500.txt
+N=500 triples=4380975 sum g3(1..500)=5005 mean=10.01 max=14
+diff g500.txt <(head -500 g3_table.txt) -> identical (CLEAN_COPY_DIFF_OK)
+python3 verify400.py g3_table.txt -> witnesses valid all n<=6000; brute force n<=300 matches; ALL CHECKS PASSED

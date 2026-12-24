@@ -1,0 +1,25 @@
+N=6000 triples=6122316211 full_checks=732333
+record g3=2 at n=1 witness 1 1 1
+record g3=3 at n=4 witness 2 2 3
+record g3=4 at n=9 witness 3 3 7
+record g3=5 at n=10 witness 3 5 7
+record g3=6 at n=21 witness 7 7 13
+record g3=7 at n=28 witness 7 13 15
+record g3=8 at n=36 witness 6 15 23
+record g3=9 at n=64 witness 7 23 43
+record g3=10 at n=81 witness 13 31 47
+record g3=11 at n=132 witness 43 47 53
+record g3=12 at n=144 witness 47 47 62
+record g3=13 at n=192 witness 47 79 79
+record g3=14 at n=256 witness 53 95 122
+record g3=15 at n=512 witness 46 239 242
+record g3=16 at n=513 witness 59 231 239
+record g3=17 at n=516 witness 95 215 223
+record g3=18 at n=1026 witness 187 383 474
+record g3=19 at n=1152 witness 239 447 485
+record g3=20 at n=2052 witness 383 475 1214
+record g3=21 at n=2200 witness 479 719 1023
+record g3=22 at n=4131 witness 479 1659 2015
+record g3=23 at n=4384 witness 446 1914 2047
+record g3=24 at n=4385 witness 959 1403 2047
+sum g3(1..6000)=102197 mean=17.032833 max=24
